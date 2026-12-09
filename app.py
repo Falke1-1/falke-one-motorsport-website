@@ -242,8 +242,8 @@ def build_event_card(event: dict) -> str:
 
 # 1. НАСТРОЙКИ СТРАНИЦЫ
 st.set_page_config(
-    page_title="FALKE ONE MOTORSPORT",
-    page_icon="miniem.png ",
+    page_title="FALKE ONE MOTORSPORT | Sim Racing Team & F1Performance Setups",
+    page_icon=Image.open("miniem.png"),
     layout="wide",
     initial_sidebar_state="collapsed"
 )
@@ -614,3 +614,35 @@ st.markdown(f'<a href="{SOCIAL_LINKS["lfm"]}" class="link-btn" target="_blank">�
 #  11. ФУТЕР
 st.markdown("---")
 st.markdown("<p style='text-align: center; color: rgba(255, 215, 0, 0.45); font-size: 12px; margin-bottom: 4px;'>© 2026 FALKE ONE MOTORSPORT (FOM) &amp; F1Performance · Разработка сайта и авторские проекты: Арсений Семёнов (FALKE1_1). Все права защищены.</p><p style='text-align: center; color: rgba(255, 215, 0, 0.30); font-size: 11px; margin-top: 0;'>Сайт носит исключительно информационный характер и не осуществляет сбор и хранение персональных данных посетителей.</p>", unsafe_allow_html=True)
+
+#  12. SEO-МЕТАТЕГИ И СЕМАНТИЧЕСКИЙ БЛОК
+SEO_HEAD_HTML = """
+<script>
+(function () {
+  var head = window.parent.document.head;
+  function setMeta(attr, key, content) {
+    if (head.querySelector('meta[' + attr + '="' + key + '"]')) return;
+    var el = window.parent.document.createElement('meta');
+    el.setAttribute(attr, key);
+    el.setAttribute('content', content);
+    head.appendChild(el);
+  }
+  setMeta('name', 'description', 'FALKE ONE MOTORSPORT (FOM) — официальный портал симрейсинг-команды в Assetto Corsa на платформе Low Fuel Motorsport (LFM). Состав пилотов, болиды GT3, Cup и TCR, результаты эндурансов и бесплатные гоночные сетапы от инженерного бюро F1Performance.');
+  setMeta('name', 'keywords', 'FALKE ONE MOTORSPORT, FOM, F1Performance, Assetto Corsa, Low Fuel Motorsport, LFM, симрейсинг, sim racing, сетапы Assetto Corsa, бесплатные сетапы, GT3, Porsche GT3 Cup, BMW M4 GT3, Cupra TCR');
+  setMeta('name', 'author', 'Arseniy Semenov (FALKE1_1)');
+  setMeta('name', 'robots', 'index, follow');
+  setMeta('property', 'og:type', 'website');
+  setMeta('property', 'og:title', 'FALKE ONE MOTORSPORT × F1Performance');
+  setMeta('property', 'og:description', 'Официальный сайт симрейсинг-команды FALKE ONE MOTORSPORT и инженерного бюро F1Performance. Бесплатные сетапы, телеметрия и состав пилотов LFM.');
+  setMeta('property', 'og:url', 'https://falke-one-motorsport.streamlit.app/');
+  if (!head.querySelector('link[rel="canonical"]')) {
+    var canonical = window.parent.document.createElement('link');
+    canonical.setAttribute('rel', 'canonical');
+    canonical.setAttribute('href', 'https://falke-one-motorsport.streamlit.app/');
+    head.appendChild(canonical);
+  }
+})();
+</script>
+"""
+st.iframe(SEO_HEAD_HTML, height=0)
+st.markdown("<div style='position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;'><h2>FALKE ONE MOTORSPORT (FOM) и F1Performance</h2><p>FALKE ONE MOTORSPORT (FOM) — симрейсинг-команда и инженерное бюро F1Performance. Пилоты выступают в Assetto Corsa на платформе Low Fuel Motorsport (LFM), а F1Performance публикует бесплатные гоночные сетапы, телеметрию и настройки для GT3, Porsche GT3 Cup, BMW M4 GT3 и Cupra TCR.</p></div>", unsafe_allow_html=True)
