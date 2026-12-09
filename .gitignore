@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.qwen/
+QWEN.md
+AGENTS.md
+CLAUDE.md
+.DS_Store
+Thumbs.db

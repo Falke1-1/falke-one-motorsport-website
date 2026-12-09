@@ -25,6 +25,42 @@ SIMULATORS = [
     {"title": "AUTOMOBILISTA 2", "image": "ams2_bg.png"},
 ]
 
+#  Болиды
+CARS = [
+    {"title": "BMW M4 2021 GT3", "subtitle": "FALKE ONE MOTORSPORT Livery", "image": "car.jpg"},
+    {"title": "Porsche 911 GT3 Cup (992)", "subtitle": "FALKE ONE MOTORSPORT Livery", "image": "Porsche.jpg"},
+    {"title": "Cupra Leon Competición TCR", "subtitle": "FALKE ONE MOTORSPORT Livery", "image": "Cupra.jpg"},
+    # {"title": "Porsche 911 GT3 R", "subtitle": "FALKE ONE MOTORSPORT Livery", "image": "porsche_gt3r.jpg"},
+    # {"title": "Audi R8 LMS GT3", "subtitle": "FALKE ONE MOTORSPORT Livery", "image": "audi_r8_lms.jpg"},
+]
+
+#  События / достижения
+EVENTS = [
+    {
+        "date": "07.11.2026",
+        "title": "4h Monza",
+        "classes": "GT3/LMP2/HYP",
+        "image": "monza_4h.png",
+        "sponsor_logo": "sponsor_f1p.png",
+        "results": [
+            {"category": "LMP2 #17/#145", "quali": "P10", "race": "P7"},
+            {"category": "GT3 #15/#23", "quali": "P15", "race": "P18"},
+        ],
+    },
+    # Шаблон нового события:
+    # {
+    #     "date": "ДД.ММ.ГГГГ",
+    #     "title": "Название гонки",
+    #     "classes": "GT3/LMP2/HYP",
+    #     "image": "фото_гонки.png",
+    #     "sponsor_logo": "логотип_спонсора.png",
+    #     "results": [
+    #         {"category": "LMP2 #00/#000", "quali": "P0", "race": "P0"},
+    #         {"category": "GT3 #0/#00", "quali": "P0", "race": "P0"},
+    #     ],
+    # },
+]
+
 #  Сетапы
 SETUPS = [
     {
