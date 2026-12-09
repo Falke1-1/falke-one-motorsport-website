@@ -629,7 +629,6 @@ SEO_HEAD_HTML = """
     el.setAttribute('content', content);
     head.appendChild(el);
   }
-  setMeta('name', 'google-site-verification', 'BE5bEKIgxVxSf7CPjMpo2QSNQOHhBZcgJ3R4ZhDwi7w');
   setMeta('name', 'description', 'FALKE ONE MOTORSPORT (FOM) — официальный портал симрейсинг-команды в Assetto Corsa на платформе Low Fuel Motorsport (LFM). Состав пилотов, болиды GT3, Cup и TCR, результаты эндурансов и бесплатные гоночные сетапы от инженерного бюро F1Performance.');
   setMeta('name', 'keywords', 'FALKE ONE MOTORSPORT, FOM, F1Performance, Assetto Corsa, Low Fuel Motorsport, LFM, симрейсинг, sim racing, сетапы Assetto Corsa, бесплатные сетапы, GT3, Porsche GT3 Cup, BMW M4 GT3, Cupra TCR');
   setMeta('name', 'author', 'Arseniy Semenov (FALKE1_1)');
