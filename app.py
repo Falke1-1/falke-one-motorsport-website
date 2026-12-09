@@ -453,6 +453,8 @@ st.markdown("""
         .side-banner { display: none !important; }
     }
 
+    iframe[height="1"] { display: none !important; height: 0 !important; margin: 0 !important; padding: 0 !important; }
+
     .block-container { max-width: 1150px !important; margin: 0 auto !important; }
     </style>
 """, unsafe_allow_html=True)
@@ -644,5 +646,5 @@ SEO_HEAD_HTML = """
 })();
 </script>
 """
-st.iframe(SEO_HEAD_HTML, height=0)
+st.iframe(SEO_HEAD_HTML, height=1)
 st.markdown("<div style='position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;'><h2>FALKE ONE MOTORSPORT (FOM) и F1Performance</h2><p>FALKE ONE MOTORSPORT (FOM) — симрейсинг-команда и инженерное бюро F1Performance. Пилоты выступают в Assetto Corsa на платформе Low Fuel Motorsport (LFM), а F1Performance публикует бесплатные гоночные сетапы, телеметрию и настройки для GT3, Porsche GT3 Cup, BMW M4 GT3 и Cupra TCR.</p></div>", unsafe_allow_html=True)
